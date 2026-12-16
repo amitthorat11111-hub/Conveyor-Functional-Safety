@@ -36,7 +36,7 @@ The test output log and scenario table are saved under `reports/`. No actual boa
 - The presentation is provided separately to avoid publishing student IDs.
 - `meeting_notes/`: actual team meeting minutes to be added
 
-### Before submitting to Stud.IP
+### Project status and Future work
 1. Confirm selected system and team members/roles.
 2. Establish operational scenarios and a justified target SIL/PL with an appropriate machinery risk-assessment method.
 3. Select real safety devices and obtain their reliable datasheets/failure data.
