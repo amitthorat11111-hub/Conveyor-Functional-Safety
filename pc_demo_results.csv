@@ -1,0 +1,9 @@
+test_id,scenario,expected_motor,expected_state,actual_motor,actual_state,result
+TC-01,Initial power-up; no start,False,STOPPED,False,STOPPED,PASS
+TC-02,Separate reset then start,True,RUNNING,True,RUNNING,PASS
+TC-03,E-stop pressed,False,STOPPED,False,STOPPED,PASS
+TC-04,Channel disagreement,False,FAULT,False,FAULT,PASS
+TC-05,Release without reset must not restart,False,STOPPED,False,STOPPED,PASS
+TC-06,Watchdog fault bit,False,FAULT,False,FAULT,PASS
+TC-07,Feedback fault bit,False,FAULT,False,FAULT,PASS
+TC-08,Cannot reset while E-stop open,False,STOPPED,False,STOPPED,PASS

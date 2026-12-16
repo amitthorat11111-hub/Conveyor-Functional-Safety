@@ -1,0 +1,9 @@
+test_all_scenario_expectations (test_demo_logic.DemoTests.test_all_scenario_expectations) ... ok
+test_fault_latches_until_reset (test_demo_logic.DemoTests.test_fault_latches_until_reset) ... ok
+test_no_restart_after_release (test_demo_logic.DemoTests.test_no_restart_after_release) ... ok
+test_reset_does_not_start (test_demo_logic.DemoTests.test_reset_does_not_start) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
