@@ -1,48 +1,128 @@
-# Functional Safety Portfolio | Conveyor Belt Emergency Stop
 
-Course: Functional Safety, Hochschule Harz, WS 2026  
-Lecturer: Prof. Jörg Fochtmann  
-Assignment: Functional Safety Portfolio, dated 03 December 2026
+# Conveyor Belt Emergency Stop – Functional Safety
 
-## Scope and status
-This is a **simple example portfolio** for a conveyor-belt emergency stop. It includes a lecture-aligned 10-15 minute presentation, a concise preliminary risk assessment, draft safety requirements, conceptual architecture, traceability, a safety plan, test planning, and a **PC-only toy logic simulation** with repeatable automated tests.
+## Project Information
 
-**Not a certified safety system. Do not use this code to control a real machine, motor, relay, or emergency-stop circuit.** A real installation must use properly engineered and validated safety components, independent protection circuits, and specialist review. The demo's simulated input bits do not provide a protective function.
+- **University:** Hochschule Harz
+- **Course:** Functional Safety
+- **Semester:** Winter Semester 2026/27
+- **Lecturer:** Prof. Jörg Fochtmann
+- **Project:** Conveyor Belt Emergency Stop System
 
-### Professor's original examples vs our choice
-The lecturer mentions airbag, burner, and point-of-care analyzer as example topics. The portfolio brief describes work for a safety-relevant **product or process**. This conveyor example is a proposed alternative, not an explicitly approved class project. Confirm topic acceptance and the chosen team scope with Prof. Fochtmann.
+## 1. Project Overview
 
-### Quick start (PC demo)
+This academic project presents a functional safety concept for an industrial conveyor belt emergency stop system.
+
+The project focuses on hazard identification, risk assessment, safety requirements, conceptual system architecture, verification and validation, and Python-based simulation of emergency stop logic.
+
+## 2. Project Objectives
+
+- Identify potential conveyor system hazards.
+- Develop preliminary safety goals and requirements.
+- Define a conceptual safety system architecture.
+- Demonstrate emergency stop and controlled restart logic.
+- Establish traceability between hazards, requirements and test cases.
+- Evaluate simulated system behavior through automated testing.
+
+## 3. Safety Functions
+
+- Emergency stop activation
+- Prevention of unintended restart
+- Controlled manual reset
+- Input channel monitoring
+- Simulated fault detection
+- Transition to a safe state
+
+## 4. Methodology
+
+The project follows a functional safety lifecycle approach:
+
+1. System definition
+2. Hazard identification and risk assessment
+3. Safety requirements specification
+4. Conceptual system architecture
+5. Software logic simulation
+6. Verification and validation
+7. Documentation and traceability
+
+## 5. Repository Structure
+
+| File | Description |
+|---|---|
+| 00_system_scope.md | System definition and scope |
+| 01_hazard_and_risk.md | Preliminary hazard and risk assessment |
+| 02_safety_goals_and_srs.md | Safety goals and requirements |
+| 03_traceability.csv | Requirements traceability matrix |
+| 04_concept_architecture.md | Conceptual system architecture |
+| 05_safety_plan.md | Functional safety plan |
+| 06_integrity_metrics.md | Safety integrity evaluation methodology |
+| 07_v_and_v_plan.md | Verification and validation plan |
+| 08_lifecycle_register.csv | Safety lifecycle documentation |
+| 09_pending_evidence.md | Outstanding validation evidence |
+| demo_logic.py | Python simulation |
+| test_demo_logic.py | Automated unit tests |
+| pc_demo_results.csv | Simulation results |
+| coverage_report.txt | Code coverage report |
+| unit_test_output.txt | Unit test results |
+| unit_test_rerun.txt | Recorded test rerun results |
+
+## 6. Software Demonstration
+
+The Python simulation demonstrates the expected behavior of the conceptual emergency stop logic under selected operating and fault conditions.
+
+### Run the simulation
+
+```bash
+python demo_logic.py
 ```
-python src/demo_logic.py
-python -m unittest discover -s tests -v
+
+### Run the unit tests
+
+```bash
+python -m unittest discover -s . -v
 ```
-The test output log and scenario table are saved under `reports/`. No actual board, safety relay, contactors, sensors, CAN bus, or failure-rate measurement has been tested.
 
-### Repository map
-- `docs/00_system_scope.md`: functionality, operating limits, block diagram
-- `docs/01_hazard_and_risk.md`: short risk assessment, target SIL **not yet derived**
-- `docs/02_safety_goals_and_srs.md`: safety goals and requirements
-- `docs/03_traceability.csv`: hazard -> safety goal -> requirement -> test
-- `docs/04_concept_architecture.md`: HW/SW architecture and mechanisms
-- `docs/05_safety_plan.md`: responsibilities, milestones, controls
-- `docs/06_integrity_metrics.md`: SFF, DC, PFD, PFH, CC models and missing data
-- `docs/07_v_and_v_plan.md`: module, integration, system test design and coverage
-- `docs/08_lifecycle_register.csv`: lifecycle inputs, outputs, owner and revisions
-- `docs/09_pending_evidence.md`: items to complete before claiming compliance
-- `src/demo_logic.py`: stand-alone **non-safety** Boolean state machine
-- `tests/test_demo_logic.py`: automated demonstration checks
-- `reports/pc_demo_results.csv` and `reports/unit_test_output.txt`: model-only evidence
-- The presentation is provided separately to avoid publishing student IDs.
-- `meeting_notes/`: actual team meeting minutes to be added
+## 7. Verification Results
 
-### Project status and Future work
-1. Confirm selected system and team members/roles.
-2. Establish operational scenarios and a justified target SIL/PL with an appropriate machinery risk-assessment method.
-3. Select real safety devices and obtain their reliable datasheets/failure data.
-4. Complete SFF, DC, PFH/PFD (when applicable), CCF and architectural evidence at safety-function level.
-5. Perform hardware, integration and system tests, output feedback tests, timings and documented coverage; collect actual logs.
-6. Add source code / test results from the actual prototype, along with reviews, meeting minutes and revision history.
-7. Update presentation and submit complete dataset on Stud.IP.
+The previously recorded software demonstration reports show:
 
-**Do not post the lecturer's slides or portfolio PDF in a public GitHub repository without permission.** Keep the project repository private until the group and instructor agree.
+| Parameter | Result |
+|---|---|
+| Automated unit tests | 4 |
+| Passed tests | 4 |
+| Failed tests | 0 |
+| Reported code coverage | 92% |
+
+These results apply only to the Python simulation.
+
+## 8. Tools and Technologies
+
+- Python
+- Python unittest
+- GitHub
+- Markdown
+- CSV
+- Microsoft PowerPoint
+
+## 9. Project Status and Future Work
+
+The preliminary safety concept, supporting documentation, Python simulation and initial software verification results are available.
+
+Further development includes:
+
+- Detailed risk assessment and SIL/PL determination
+- Safety component selection
+- Safety integrity calculations
+- Hardware implementation and validation
+- Integration and system-level testing
+- Collection of additional verification evidence
+
+## 10. Conclusion
+
+This project demonstrates the application of functional safety principles to a conveyor belt emergency stop concept.
+
+It connects hazard analysis, safety requirements, conceptual design, software simulation and verification through structured engineering documentation.
+
+## Disclaimer
+
+This repository is intended exclusively for academic and educational purposes. The Python simulation is not a certified safety controller and must not be used to operate real industrial machinery. Hardware safety validation and compliance assessment remain outside the demonstrated results.
