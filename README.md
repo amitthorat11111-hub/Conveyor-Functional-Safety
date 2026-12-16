@@ -9,6 +9,17 @@
 - **Lecturer:** Prof. Jörg Fochtmann
 - **Project:** Conveyor Belt Emergency Stop System
 
+## Project Team
+
+| Team Member | Student ID |
+|---|---|
+| Jesika Jariwala | U40274 |
+| Amit Thorat | U40803 |
+| Sharda Narwade | U40704 |
+| Harshita Jadhav | U40701 |
+| Srushti Umbarje | U40705 |
+| Shreyash Warungse | U40778 |
+
 ## 1. Project Overview
 
 This academic project presents a functional safety concept for an industrial conveyor belt emergency stop system.
