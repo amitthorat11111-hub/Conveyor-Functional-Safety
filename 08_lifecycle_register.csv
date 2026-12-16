@@ -1,0 +1,10 @@
+Phase,Input,Output,Document ID,Version,Owner,Review status
+Definition,Portfolio brief,Scope,DOC-00,0.1 DRAFT,TBD,OPEN
+Risk,Scope and use cases,Hazard assessment,DOC-01,0.1 DRAFT,TBD,OPEN
+Specification,Risk assessment,Safety goals and SRS,DOC-02,0.1 DRAFT,TBD,OPEN
+Design,SRS,Architecture,DOC-04,0.1 DRAFT,TBD,OPEN
+Safety management,Brief and team roles,Safety plan,DOC-05,0.1 DRAFT,TBD,OPEN
+Quantitative,Datasheets and architecture,SFF/DC/PFD/PFH/CC analysis,DOC-06,NOT STARTED,TBD,OPEN
+Implementation,Requirements and architecture,Code and test cases,SRC-01,0.1 PC MODEL,TBD,MODEL ONLY
+Verification,Code and SRS,Test logs,TEST-01,0.1 PC MODEL,TBD,MODEL ONLY
+Release,All evidence,Reviewed final dataset,SUB-01,NOT STARTED,TBD,OPEN

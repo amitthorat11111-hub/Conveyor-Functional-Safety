@@ -1,0 +1,8 @@
+Hazard,Safety goal,Requirement,Test,Evidence,Status
+H-01,SG-01,SR-01,TC-03,PC Boolean model,MODEL ONLY
+H-02,SG-02,SR-02,TC-05,PC Boolean model,MODEL ONLY
+H-03,SG-03,SR-03,TC-04,PC Boolean model,MODEL ONLY
+H-03,SG-03,SR-04,TC-06;TC-07,PC Boolean model,MODEL ONLY
+H-01;H-03,SG-01;SG-03,SR-05,TBD,No hardware evidence,OPEN
+H-01,SG-01,SR-06,TBD,No timing evidence,OPEN
+ALL,ALL,SR-07,TBD,No review approval,OPEN
