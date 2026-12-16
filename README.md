@@ -1,2 +1,2 @@
-# Conveyor-Functional-Safety
-Functional Safety Portfolio – Conveyor Belt Emergency Stop System, Hochschule Harz, Winter Semester 2026/27
+# Team meeting records
+Add real dates, attendees, roles, decisions, assigned actions and links to evidence. No meetings are fabricated in this template.
