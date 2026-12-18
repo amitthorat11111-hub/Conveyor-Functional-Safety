@@ -143,3 +143,7 @@ This project demonstrates the application of functional safety principles to a c
 ## Disclaimer
 
 This repository is intended exclusively for academic and educational purposes. The Python simulation is not a certified safety controller and must not be used to operate real industrial machinery. Hardware safety validation and compliance assessment remain outside the demonstrated results.
+
+## LinkedIn Connect
+
+This repo includes an MCP configuration for the open-source LinkedIn MCP Server, so an AI assistant (e.g. Claude Code) can send connection requests, read profiles and message contacts with your own LinkedIn session. See [LINKEDIN_CONNECT.md](LINKEDIN_CONNECT.md) for setup.
