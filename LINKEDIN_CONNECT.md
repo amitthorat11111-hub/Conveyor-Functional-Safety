@@ -43,7 +43,9 @@ Send a LinkedIn connection request to <profile URL> with the note
 Show me my LinkedIn profile headline and suggest how to mention this project.
 ```
 
-Write actions (connect, message) ask for confirmation before sending.
+`send_message` has its own confirmation step (`confirm_send`). `connect_with_person` does not:
+it sends as soon as it runs. It is marked as a destructive tool, so Claude Code asks you to
+approve each call unless you have allowed it permanently. Read the prompt before approving.
 
 ## Updating
 
